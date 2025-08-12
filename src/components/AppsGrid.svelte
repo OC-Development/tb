@@ -28,12 +28,12 @@
       hash = ((hash << 5) - hash + id.charCodeAt(i)) & 0xffffffff;
     }
     
-    const hue1 = Math.abs(hash) % 360;
-    const hue2 = (hue1 + 120) % 360;
+    const hue1 = 190; // DZ Crew cyan
+    const hue2 = 200; // slight variation
     
     return [
-      `hsl(${hue1}, 70%, 60%)`,
-      `hsl(${hue2}, 70%, 60%)`
+      `hsl(${hue1}, 100%, 50%)`,
+      `hsl(${hue2}, 100%, 60%)`
     ];
   }
 
